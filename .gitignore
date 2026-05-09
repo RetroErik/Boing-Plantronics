@@ -1,0 +1,8 @@
+# NASM listing files (regenerable, large)
+bin/**/*.lst
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
